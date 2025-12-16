@@ -1,0 +1,20 @@
+#GPS eph(1)
+‪D:\zly\deskdop\RT_Data\base\20241019\20241019.nav
+
+#BDS eph(2)
+
+#obs_rover(3)
+D:\zly\deskdop\RT_Data\rover\20241019\20241019062400.obs
+
+#obs_base(4)
+D:\zly\deskdop\RT_Data\base\20241019\20241019.obs
+
+#precise eph (5)
+
+#precise clk (6)
+
+#atx (7)
+
+#outputfile (8)
+D:\zly\deskdop\RTKUI\RTK_result.pos
+
